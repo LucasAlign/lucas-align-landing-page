@@ -19,6 +19,7 @@ import {
   MessageCircle,
   Mountain,
   PenLine,
+  RefreshCw,
   Target,
   UsersRound,
   X,
@@ -35,6 +36,14 @@ const appBasePath = import.meta.env.BASE_URL.endsWith("/")
   : `${import.meta.env.BASE_URL}/`;
 
 const products = [
+  {
+    icon: RefreshCw,
+    title: "Orbit",
+    description:
+      "A focused API key rotation tool for development teams. Plan rotations, validate replacement credentials, and track the rotation process from start to finish. Preview.",
+    href: `${appBasePath}orbit`,
+    learnMore: "Explore Orbit",
+  },
   {
     icon: HandHeart,
     title: "Wraparound",
@@ -284,6 +293,9 @@ export default function Home() {
             <button onClick={() => scrollTo("products")} className="text-sm font-semibold text-[#4f6074] hover:text-[#9b5c37] transition-colors">
               Products
             </button>
+            <a href={`${appBasePath}orbit`} className="text-sm font-semibold text-[#4f6074] hover:text-[#9b5c37] transition-colors">
+              Orbit
+            </a>
             <button onClick={() => scrollTo("values")} className="text-sm font-semibold text-[#4f6074] hover:text-[#9b5c37] transition-colors">
               Core Values
             </button>
@@ -317,6 +329,9 @@ export default function Home() {
             <button onClick={() => scrollTo("products")} className="text-left text-base font-semibold text-[#26384d] py-2 border-b border-[#d8d1c4]">
               Products
             </button>
+            <a href={`${appBasePath}orbit`} className="text-left text-base font-semibold text-[#26384d] py-2 border-b border-[#d8d1c4]">
+              Orbit
+            </a>
             <button onClick={() => scrollTo("values")} className="text-left text-base font-semibold text-[#26384d] py-2 border-b border-[#d8d1c4]">
               Core Values
             </button>
