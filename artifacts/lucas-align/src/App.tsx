@@ -6,6 +6,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Engage from "@/pages/engage";
 import Collab from "@/pages/collab";
+import Orbit from "@/pages/orbit";
 import Wraparound from "@/pages/wraparound";
 import KeyFamDashboard from "@/pages/dashboard";
 import WraparoundPricing from "@/pages/wraparound-pricing";
@@ -17,6 +18,7 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/collab" component={Collab} />
+      <Route path="/orbit" component={Orbit} />
       <Route path="/wraparound" component={Wraparound} />
       <Route path="/engage" component={Engage} />
       <Route path="/dashboard" component={KeyFamDashboard} />
